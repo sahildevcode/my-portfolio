@@ -29,6 +29,7 @@
 html, body {
   overflow-x: hidden;
   max-width: 100%;
+  scroll-padding-top: 72px;
 }
 
 body {

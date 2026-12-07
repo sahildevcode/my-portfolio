@@ -441,6 +441,24 @@ function getAIResponse(query, config) {
   if (q.includes("stack") || q.includes("tech") || q.includes("react") || q.includes("html") || q.includes("language")) {
     return k.tech_stack;
   }
+  if (q.includes("project") || q.includes("work") || q.includes("demo") || q.includes("kuldeep") || q.includes("pkc") || q.includes("supplement") || q.includes("og")) {
+    const projectLinks = config.projects.map(p =>
+      `• <strong>${p.title}:</strong> <a href="${p.liveDemo}" target="_blank" rel="noopener noreferrer" class="text-blue-400 underline">${p.liveDemo}</a>`
+    ).join("<br>");
+    return `Here are ${dev.name}'s live featured projects:<br>${projectLinks}`;
+  }
+  if (q.includes("linkedin") || q.includes("linkdin")) {
+    return `Here is ${dev.name}'s LinkedIn profile: <a href="${links.linkedin}" target="_blank" rel="noopener noreferrer" class="text-blue-400 underline font-semibold">${links.linkedin}</a>`;
+  }
+  if (q.includes("email") || q.includes("mail") || q.includes("gmail")) {
+    return `You can email ${dev.name} at <a href="mailto:${links.email}" class="text-blue-400 underline font-semibold">${links.email}</a>.`;
+  }
+  if (q.includes("github") || q.includes("git")) {
+    return `Check out ${dev.name}'s GitHub repositories here: <a href="${links.github}" target="_blank" rel="noopener noreferrer" class="text-blue-400 underline font-semibold">${links.github}</a>`;
+  }
+  if (q.includes("link") || q.includes("social") || q.includes("profile") || q.includes("connect")) {
+    return `Here are ${dev.name}'s official links:<br>• <strong>LinkedIn:</strong> <a href="${links.linkedin}" target="_blank" rel="noopener noreferrer" class="text-blue-400 underline">${links.linkedin}</a><br>• <strong>Email:</strong> <a href="mailto:${links.email}" class="text-blue-400 underline">${links.email}</a><br>• <strong>GitHub:</strong> <a href="${links.github}" target="_blank" rel="noopener noreferrer" class="text-blue-400 underline">${links.github}</a><br>• <strong>Fiverr:</strong> <a href="${links.fiverr}" target="_blank" rel="noopener noreferrer" class="text-blue-400 underline">${links.fiverr}</a>`;
+  }
   if (q.includes("hire") || q.includes("contact") || q.includes("order") || q.includes("fiverr") || q.includes("whatsapp")) {
     return `${k.hire} Click here to <a href="${links.fiverr}" target="_blank" class="text-blue-400 underline font-semibold">Open Fiverr Profile</a>.`;
   }

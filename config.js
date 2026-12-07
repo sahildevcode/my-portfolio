@@ -22,9 +22,9 @@ const PORTFOLIO_CONFIG = {
   links: {
     fiverr: "https://www.fiverr.com/zavi_001", // Replace with your Fiverr profile/gig link
     upwork: "https://www.upwork.com",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com",
-    email: "developer.pro@example.com", // Replace with your email
+    github: "https://github.com/sahildevcode",
+    linkedin: "https://www.linkedin.com/in/sahildev-code",
+    email: "sahildevcode@gmail.com", // Replace with your email
     whatsapp: "+1234567890", // Replace with your WhatsApp number with country code (e.g. +91...)
     resume: "#"
   },
