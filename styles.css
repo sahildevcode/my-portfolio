@@ -26,11 +26,15 @@
   scroll-behavior: smooth;
 }
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 body {
   font-family: var(--font-main);
   background-color: var(--bg-dark);
   color: #f1f5f9;
-  overflow-x: hidden;
   selection-background-color: #3b82f6;
   selection-color: #ffffff;
 }
